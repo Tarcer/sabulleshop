@@ -53,7 +53,7 @@ function Footer() {
                         </h2>
                         <ul className="text-gray-500 dark:text-gray-400">
                             <li className="mb-4">
-                                <a href="#" className="hover:underline ">
+                                <a href="https://www.instagram.com/sabulle.fr/" className="hover:underline ">
                                     Instagram
                                 </a>
                             </li>

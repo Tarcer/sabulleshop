@@ -24,7 +24,7 @@ const Abonnement = () => {
             Rejoignez l'Élite : Le Cercle Prestigieux 
             <span className=" relative inline-block text-6xl font-bold ml-2 motion-delay-300 motion-preset-pop 
             motion-translate-y-in-150 text-transparent bg-gradient-to-br  bg-clip-text from-[#c5a888]  to-orange-200">
-                Le Club
+                Le Clube
             </span>
         </h2>
             
